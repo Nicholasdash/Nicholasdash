@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Nicholas Ndambuki 👋
 
-<!--
-**Nicholasdash/Nicholasdash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Web Developer | IT Solutions
 
-Here are some ideas to get you started:
+I am a software developer and the founder of **Apps Joniqc Computers**, focused on developing practical digital solutions for businesses and organisations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work involves website development, business management systems, ERP solutions and web applications.
+
+## What I Do
+
+- Website Design and Development
+- Web Application Development
+- ERP and Business Management Systems
+- School Management Systems
+- Database Design and Management
+- IT Systems and Networking
+
+## Technologies & Tools
+
+- **Web Development:** WordPress, PHP, Laravel, HTML5, CSS3, JavaScript
+- **Databases:** MySQL, PostgreSQL
+- **Development Tools:** Git, GitHub, VS Code
+- **Frontend:** React, Next.js, TypeScript
+
+## Featured Portfolio
+
+Explore websites developed by Apps Joniqc Computers:
+
+**[WordPress Website Portfolio](https://github.com/Nicholasdash/wordpress-website-portfolio)**
+
+## Business
+
+**Apps Joniqc Computers**
+
+Website Development | ERP Solutions | Web Applications
+
+Website: https://app.joniqccomputers.co.ke/
+
+---
+
+*Building practical digital solutions through technology.*
