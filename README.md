@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Eng. Nicholas Ndambuki - Apps Joniqc Computers">
+</p>
+
 # Hi, I'm Nicholas Ndambuki 👋
 
 ### Software Developer | Web Developer | IT Solutions
